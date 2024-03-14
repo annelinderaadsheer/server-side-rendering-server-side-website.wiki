@@ -11,3 +11,4 @@ De feedback die ik heb gekregen neem ik mee om aan door te werken voor de aankom
 * Vraag & Aanbod op de Homepagina onder de titel plaatsen / meer informatie op de Homepagina
 * Vraag & Aanbod onderverdelen in de vraag en het aanbod los van elkaar
 * Footer uitbreiden met meer opties (social media etc.)
+* Naam van De Hallen mag weg

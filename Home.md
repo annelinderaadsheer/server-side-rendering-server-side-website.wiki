@@ -13,11 +13,11 @@ De bedoeling voor deze opdracht is het Ontwerpen en ontwikkelen van een online p
 * Coach: Cyd / Dorien
 
 ## Inhoudsopgave
-[1. Analyseren](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/1.-Analyseren)
-[1.1 Briefing](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/1.1-Briefing)
-[2. Ontwerpen](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/2.-Ontwerpen)
-[3. Bouwen](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/3.-Bouwen)
-[4. Integreren](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/4.-Integreren)
-[5. Testen](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/5.-Testen)
-[Review opdrachtgever](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/Review-opdrachtgever)
+* [1. Analyseren](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/1.-Analyseren)
+* [1.1 Briefing](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/1.1-Briefing)
+* [2. Ontwerpen](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/2.-Ontwerpen)
+* [3. Bouwen](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/3.-Bouwen)
+* [4. Integreren](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/4.-Integreren)
+* [5. Testen](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/5.-Testen)
+* [Review opdrachtgever](https://github.com/annelinderaadsheer/server-side-rendering-server-side-website/wiki/Review-opdrachtgever)
 

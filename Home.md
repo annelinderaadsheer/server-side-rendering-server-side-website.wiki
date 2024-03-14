@@ -11,3 +11,6 @@ De bedoeling voor deze opdracht is het Ontwerpen en ontwikkelen van een online p
 * Opdrachtgever: De Hallen
 * Product owner: Myrna de Wit
 * Coach: Cyd / Dorien
+
+## Inhoudsopgave
+

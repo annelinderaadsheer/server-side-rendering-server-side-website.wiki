@@ -6,7 +6,7 @@ Voor de opdracht van Sprint 08 heb ik gekozen voor de opdrachtgever De Hallen.
 Ik ga deze opdracht individueel uitvoeren. 
 
 ## Platform voor Buurtinitatieven in Amsterdam West
-De bedoeling voor deze opdracht is het ontwerpen en ontwikkelen van een online platform waar buurtinitatieven in Oud-West verzameld en bekeken kunnen worden. 
+De bedoeling voor deze opdracht is het ontwerpen en ontwikkelen van een online platform waar buurtinitatieven in Amsterdam Oud-West verzameld en bekeken kunnen worden. 
 
 * Opdrachtgever: De Hallen
 * Product owner: Myrna de Wit
